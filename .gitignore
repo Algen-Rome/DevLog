@@ -1,0 +1,3 @@
+includes/db.php
+assets/img/*
+!assets/img/.gitkeep
